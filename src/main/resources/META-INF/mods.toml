@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="etchedurlfilter"
+version="${file.jarVersion}"
+displayName="Etched URL Filter"
+logoFile="META-INF/modlogo.png"
+description='''
+Adds URL whitelist functionality to the Etched mod.
+'''
+
+[[dependencies.etchedurlfilter]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.etchedurlfilter]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.etchedurlfilter]]
+    modId="etched"
+    mandatory=true
+    versionRange="[3.0.0,)"
+    ordering="AFTER"
+    side="BOTH"

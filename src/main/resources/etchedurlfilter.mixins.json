@@ -1,0 +1,15 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "net.urlfilter.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "etchedurlfilter.refmap.json",
+  "mixins": [
+    "MixinRawAudioSource",
+    "MixinStreamingAudioSource",
+    "MixinEtchingMenu"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
